@@ -5,6 +5,12 @@
 
     ![image](https://user-images.githubusercontent.com/207011/169558728-9f823ad4-7f00-419d-a65d-50afdec54997.png)
 
+3. Then approve the import for Editor Colors,
+
+    ![image](https://user-images.githubusercontent.com/207011/169559381-9a5f45b9-6d18-41f1-b7ea-808e6ad58cfe.png)
+
+4. Import and restart.
+
 # Sublime
 
 Install theme on Sublime:
