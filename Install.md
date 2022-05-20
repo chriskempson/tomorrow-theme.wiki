@@ -1,15 +1,23 @@
 # IntelliJ
 
-1. Download [settings.jar](https://github.com/chriskempson/tomorrow-theme/blob/master/JetBrains/settings.jar).
-2. Go to customize on the welcome screen and then select "Import settings...",
+1. Go to Preferences > Editor > Color Scheme,
 
-    ![image](https://user-images.githubusercontent.com/207011/169558728-9f823ad4-7f00-419d-a65d-50afdec54997.png)
+    ![image](https://user-images.githubusercontent.com/207011/169562020-6f3db50a-cc29-45dc-a60c-63f0c17d48b2.png)
 
-3. Then approve the import for Editor Colors,
+2. Select the gear icon and then "Import Scheme...",
 
-    ![image](https://user-images.githubusercontent.com/207011/169559381-9a5f45b9-6d18-41f1-b7ea-808e6ad58cfe.png)
+    ![image](https://user-images.githubusercontent.com/207011/169562066-79e7df1d-66d3-484a-8fd4-69ea1cd8e098.png)
 
-4. Import and restart.
+3. Select the schemes you want to import and select "Import",
+
+    ![image](https://user-images.githubusercontent.com/207011/169562240-914ea56c-aa28-423e-a663-5c4ee878fc64.png)
+
+4. The schemes will not be in the "Scheme:" dropdown menu.
+
+## Optional/Notes
+
+- At least for the Go language the implementation was pretty terrible.
+- Go to Go to Preferences > Editor > Color Scheme > Color Scheme Font to modify the font.
 
 # Sublime
 
